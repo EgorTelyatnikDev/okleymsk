@@ -1,0 +1,1500 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%2318181b'/%3E%3Ctext x='50' y='62' font-size='32' font-family='Arial' font-weight='bold' fill='%23f59e0b' text-anchor='middle'%3EOK%3C/text%3E%3C/svg%3E"
+    />
+    <title>
+      ОклейМск — оклейка кузова полиуретаном, шумоизоляция и PDR в Москве (САО)
+    </title>
+    <meta
+      name="description"
+      content="Студия автостайлинга и детейлинга ОклейМск: оклейка кузова полиуретановой бронеплёнкой, шумоизоляция, доводчики дверей и PDR в Москве (САО). Рейтинг 5.0 на Яндекс Картах."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"
+    ></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;900&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html {
+        scroll-behavior: smooth;
+        overflow-x: hidden;
+      }
+      body {
+        font-family: "Inter", system-ui, sans-serif;
+        overflow-x: hidden;
+      }
+      .font-display {
+        font-family: "Unbounded", "Inter", sans-serif;
+      }
+      [x-cloak] {
+        display: none !important;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-zinc-950 text-zinc-200 antialiased"
+    x-data="{ mobileMenu: false, privacyOpen: false, consentOpen: false }"
+  >
+    <!-- ШАПКА -->
+    <header
+      class="fixed top-0 inset-x-0 z-40 bg-zinc-950/90 backdrop-blur border-b border-zinc-800"
+    >
+      <div
+        class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between"
+      >
+        <a
+          href="#hero"
+          class="font-display font-bold text-sm tracking-widest text-amber-400"
+          >ОКЛЕЙ<span class="text-zinc-100">МСК</span></a
+        >
+
+        <nav class="hidden md:flex items-center gap-8 text-sm text-zinc-400">
+          <a href="#advantages" class="hover:text-amber-400 transition-colors"
+            >Преимущества</a
+          >
+          <a href="#services" class="hover:text-amber-400 transition-colors"
+            >Услуги и цены</a
+          >
+          <a href="#gallery" class="hover:text-amber-400 transition-colors"
+            >Работы</a
+          >
+          <a href="#reviews" class="hover:text-amber-400 transition-colors"
+            >Отзывы</a
+          >
+          <a href="#faq" class="hover:text-amber-400 transition-colors">FAQ</a>
+          <a href="#contacts" class="hover:text-amber-400 transition-colors"
+            >Контакты</a
+          >
+        </nav>
+
+        <a
+          href="tel:+79096684058"
+          class="hidden md:flex items-center gap-2 font-display text-sm font-semibold text-zinc-100 hover:text-amber-400 transition-colors"
+        >
+          <svg
+            class="w-4 h-4 text-amber-400"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27 1.27a2 2 0 0 1 2.11.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"
+            />
+          </svg>
+          +7 (909) 668-40-58
+        </a>
+
+        <!-- Бургер -->
+        <button
+          class="md:hidden p-2 text-zinc-300"
+          @click="mobileMenu = !mobileMenu"
+          aria-label="Меню"
+        >
+          <svg
+            class="w-6 h-6 transition-transform duration-300"
+            :class="mobileMenu ? 'rotate-90' : ''"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          >
+            <path x-show="!mobileMenu" d="M4 6h16M4 12h16M4 18h16" />
+            <path x-show="mobileMenu" d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Мобильное меню -->
+      <div
+        class="md:hidden overflow-hidden transition-[max-height,opacity] duration-300 ease-in-out"
+        :style="{ maxHeight: mobileMenu ? '480px' : '0px', opacity: mobileMenu ? 1 : 0, visibility: mobileMenu ? 'visible' : 'hidden' }"
+      >
+        <div
+          class="bg-zinc-950 border-t border-zinc-800 px-4 py-4 space-y-3 text-base"
+        >
+          <div class="flex justify-end mb-2">
+            <button
+              @click="mobileMenu = false"
+              class="text-zinc-400 hover:text-amber-400 p-1"
+              aria-label="Закрыть меню"
+            >
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 6l12 12M18 6L6 18" />
+              </svg>
+            </button>
+          </div>
+          <a
+            href="#advantages"
+            @click="mobileMenu = false"
+            class="block text-zinc-300 hover:text-amber-400"
+            >Преимущества</a
+          >
+          <a
+            href="#services"
+            @click="mobileMenu = false"
+            class="block text-zinc-300 hover:text-amber-400"
+            >Услуги и цены</a
+          >
+          <a
+            href="#gallery"
+            @click="mobileMenu = false"
+            class="block text-zinc-300 hover:text-amber-400"
+            >Работы</a
+          >
+          <a
+            href="#reviews"
+            @click="mobileMenu = false"
+            class="block text-zinc-300 hover:text-amber-400"
+            >Отзывы</a
+          >
+          <a
+            href="#faq"
+            @click="mobileMenu = false"
+            class="block text-zinc-300 hover:text-amber-400"
+            >FAQ</a
+          >
+          <a
+            href="#contacts"
+            @click="mobileMenu = false"
+            class="block text-zinc-300 hover:text-amber-400"
+            >Контакты</a
+          >
+          <a
+            href="tel:+79096684058"
+            class="block font-display font-semibold text-amber-400"
+            >+7 (909) 668-40-58</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- ГЕРОЙ -->
+    <section
+      id="hero"
+      class="relative min-h-[560px] sm:min-h-[92vh] flex items-center pt-16"
+    >
+      <div class="absolute inset-0">
+        <img
+          src="car1.jpg"
+          alt="Автомобиль в студии автостайлинга ОклейМск — оклейка и детейлинг"
+          class="w-full h-full object-cover"
+        />
+        <div
+          class="absolute inset-0 bg-gradient-to-b from-zinc-950/80 via-zinc-950/70 to-zinc-950"
+        ></div>
+      </div>
+      <div class="relative max-w-6xl mx-auto px-4 py-16 w-full">
+        <div class="max-w-2xl">
+          <p class="font-display text-amber-400 text-xs tracking-[0.35em] mb-6">
+            МОСКВА (САО) · БРОНЕПЛЁНКА И ДИТЕЙЛИНГ · РЕЙТИНГ 5.0
+          </p>
+          <h1
+            class="font-display font-bold text-2xl sm:text-4xl lg:text-5xl leading-tight text-zinc-50"
+          >
+            Профессиональное
+            <span class="text-amber-400">бронирование кузова</span>
+            полиуретановой плёнкой в Москве
+          </h1>
+          <p
+            class="mt-6 text-base sm:text-lg text-zinc-300 leading-relaxed max-w-xl"
+          >
+            Оклейка зон риска и полный комплекс защиты кузова полиуретановыми
+            плёнками высшего класса (глянец, сатин, мат). Шумоизоляция, доводчики
+            дверей и PDR. Честная гарантия и бесплатная коррекция. Рейтинг 5.0
+            на Яндекс Картах.
+          </p>
+          <div class="mt-8 flex flex-col sm:flex-row gap-4">
+            <a
+              :href="buildWaLink('')"
+              target="_blank"
+              rel="noopener"
+              class="inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-zinc-950 font-display font-semibold text-sm sm:text-base px-7 py-4 rounded-xl transition-colors"
+            >
+              <svg
+                class="w-5 h-5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z" />
+                <path
+                  d="M8.1 14.4c-.3 1.4.6 2.7 1.9 3.2 1.2.4 2.4.2 3.2-.6l.4-.5h1v-1l-.5-.9a1 1 0 0 0-1.1-.5l-.8.3a.6.6 0 0 1-.6-.1l-.7-.7a.6.6 0 0 1-.1-.6l.3-.8a1 1 0 0 0-.5-1.1l-.9-.5v-1l-.5-.4c-.8-.8-2-.9-3 .1-1.4 1.3-1.8 3.4-1 5.6z"
+                  fill="currentColor"
+                  stroke="none"
+                />
+              </svg>
+              Рассчитать стоимость в WhatsApp
+            </a>
+            <a
+              href="#services"
+              class="inline-flex items-center justify-center gap-2 border border-zinc-600 hover:border-amber-400 text-zinc-200 hover:text-amber-400 font-display font-semibold text-sm sm:text-base px-7 py-4 rounded-xl transition-colors"
+            >
+              Услуги и цены
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПРЕИМУЩЕСТВА -->
+    <section id="advantages" class="max-w-6xl mx-auto px-4 py-20">
+      <h2
+        class="font-display text-2xl sm:text-3xl font-bold text-zinc-50 text-center"
+      >
+        Почему выбирают нас
+      </h2>
+      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 gap-5">
+        <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6">
+          <div
+            class="w-12 h-12 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-5"
+          >
+            <svg
+              class="w-6 h-6"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <path
+                d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+              />
+            </svg>
+          </div>
+          <h3 class="font-display font-semibold text-zinc-50 mb-2">
+            Рейтинг 5.0 на Яндекс Картах
+          </h3>
+          <p class="text-zinc-400 text-sm leading-relaxed">
+            Подтверждён 89 оценками и десятками реальных отзывов с фото.
+          </p>
+        </div>
+        <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6">
+          <div
+            class="w-12 h-12 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-5"
+          >
+            <svg
+              class="w-6 h-6"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <h3 class="font-display font-semibold text-zinc-50 mb-2">
+            Бесплатная коррекция через 10 дней
+          </h3>
+          <p class="text-zinc-400 text-sm leading-relaxed">
+            Мастер детально осматривает оклеенный автомобиль после первичной
+            усадки плёнки и бесплатно устраняет любые возможные микродефекты.
+          </p>
+        </div>
+        <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6">
+          <div
+            class="w-12 h-12 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-5"
+          >
+            <svg
+              class="w-6 h-6"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+          </div>
+          <h3 class="font-display font-semibold text-zinc-50 mb-2">
+            Услуги полного цикла
+          </h3>
+          <p class="text-zinc-400 text-sm leading-relaxed">
+            От оклейки кузова полиуретаном и защиты зон риска до шумоизоляции,
+            установки доводчиков дверей, керамики и удаления вмятин PDR в
+            одном чистом боксе.
+          </p>
+        </div>
+        <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6">
+          <div
+            class="w-12 h-12 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-5"
+          >
+            <svg
+              class="w-6 h-6"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M14 16H9m10 0h3v-3.14a2 2 0 0 0-.59-1.42L17 8H7l4.59-3.44A2 2 0 0 1 13 3.14V1m-6 14H3v-3.14a2 2 0 0 1 .59-1.42L7.5 8h5.59a2 2 0 0 1 1.41.59L19 12.14A2 2 0 0 1 19 14v2h-1a2 2 0 0 0-2 2v2h5m-6 0v2h5v-2"
+              />
+            </svg>
+          </div>
+          <h3 class="font-display font-semibold text-zinc-50 mb-2">
+            Чистый бокс и комфорт
+          </h3>
+          <p class="text-zinc-400 text-sm leading-relaxed">
+            Закрытый сухой бокс в многоуровневом паркинге со стабильным
+            микроклиматом и мойкой на месте. Пандус и парковка для людей с
+            инвалидностью, студия dog-friendly.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- УСЛУГИ И ЦЕНЫ -->
+    <section id="services" class="bg-zinc-900/40 border-y border-zinc-800">
+      <div class="max-w-6xl mx-auto px-4 py-20">
+        <h2
+          class="font-display text-2xl sm:text-3xl font-bold text-zinc-50 text-center"
+        >
+          Услуги и цены
+        </h2>
+        <p class="mt-3 text-center text-zinc-500 text-sm">
+          Пришлите фото автомобиля в WhatsApp — мастер рассчитает точную
+          стоимость и сроки
+        </p>
+        <div class="mt-12 space-y-10">
+          <div>
+            <h3 class="font-display text-amber-400 text-xs tracking-[0.3em] mb-4">
+              ОКЛЕЙКА И БРОНИРОВАНИЕ КУЗОВА (ПОЛИУРЕТАН, САТИН, МАТ)
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10">
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Бронирование зон риска полиуретаном"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Бронирование зон риска полиуретаном</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >49 000 ₽</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Оклейка передней части (Пакет Премиум)"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Оклейка передней части (Пакет Премиум)</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >59 000 ₽</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Полная оклейка кузова глянцевой полиуретановой пленкой"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Полная оклейка кузова глянцевой полиуретановой плёнкой</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >180 000 ₽</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Бронирование / оклейка автомобиля в матовую пленку"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Бронирование / оклейка кузова в матовую плёнку</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >180 000 ₽</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Оклейка кузова в сатиновую пленку"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Оклейка кузова в сатиновую плёнку</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >180 000 ₽</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Бронирование / оклейка лобового стекла"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Бронирование / оклейка лобового стекла</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >25 000 ₽</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Оклейка переднего бампера"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Оклейка переднего бампера</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >15 000 ₽</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Оклейка капота"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Оклейка капота</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >15 000 ₽</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Оклейка заднего бампера"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Оклейка заднего бампера</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >20 000 ₽</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Оклейка 4-х дверей"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Оклейка 4-х дверей</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >60 000 ₽</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Оклейка передних фар"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Оклейка передних фар</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >6 000 ₽</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Оклейка боковых зеркал"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Оклейка боковых зеркал</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >4 000 ₽</span
+                >
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="font-display text-amber-400 text-xs tracking-[0.3em] mb-4">
+              ШУМОИЗОЛЯЦИЯ САЛОНА И АРОК
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10">
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Шумоизоляция 4-х дверей автомобиля"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Шумоизоляция 4-х дверей автомобиля</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >24 000 ₽</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Шумоизоляция 4-х колесных арок"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Шумоизоляция 4-х колесных арок</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >24 000 ₽</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Полная тотальная шумоизоляция автомобиля"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Полная тотальная шумоизоляция автомобиля</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >80 000 ₽</span
+                >
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="font-display text-amber-400 text-xs tracking-[0.3em] mb-4">
+              ДООСНАЩЕНИЕ И ДИТЕЙЛИНГ
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10">
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Установка штатных доводчиков дверей"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Установка штатных доводчиков дверей</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >56 000 ₽</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Полировка кузова автомобиля"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Полировка кузова автомобиля</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >25 000 ₽</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Нанесение керамики на кузов"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Нанесение керамики на кузов</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >15 000 ₽</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Нанесение керамического покрытия на защитную пленку"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Нанесение керамического покрытия на защитную плёнку</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >18 000 ₽</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Удаление вмятин без покраски (PDR)"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Удаление вмятин без покраски (PDR)</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >по расчёту</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Порошковая покраска колесных дисков"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Порошковая покраска колесных дисков</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >по согласованию</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Химчистка салона"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Химчистка салона</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >по запросу</span
+                >
+              </a>
+              <a
+                href="#"
+                class="group border-b border-zinc-800 py-4 flex items-center justify-between gap-3 hover:border-amber-500/50 transition-colors"
+                data-service="Обучение профессиональной оклейке автомобилей пленкой"
+                target="_blank"
+                rel="noopener"
+              >
+                <span class="text-zinc-200 group-hover:text-amber-400 transition-colors text-sm sm:text-base"
+                  >Обучение профессиональной оклейке автомобилей плёнкой</span
+                >
+                <span class="font-display font-semibold text-amber-400 text-sm whitespace-nowrap"
+                  >100 000 ₽</span
+                >
+              </a>
+            </div>
+          </div>
+
+        </div>
+        <p class="mt-6 text-xs text-zinc-600">
+          Кликните по услуге, чтобы задать вопрос о ней в WhatsApp.
+        </p>
+      </div>
+    </section>
+
+    <!-- ГАЛЕРЕЯ -->
+    <section id="gallery" class="max-w-6xl mx-auto px-4 py-20">
+      <h2
+        class="font-display text-2xl sm:text-3xl font-bold text-zinc-50 text-center"
+      >
+        Наши работы
+      </h2>
+      <p class="mt-3 text-center text-zinc-500 text-sm">
+        По каждому заказу присылаем фотоотчёт — реальные работы студии
+      </p>
+      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 gap-5">
+        <figure
+          class="relative rounded-2xl overflow-hidden border border-zinc-800"
+        >
+          <img
+            src="car1.jpg"
+            alt="Бронирование кузова полиуретаном в ОклейМск"
+            class="w-full h-64 sm:h-80 object-cover"
+            loading="lazy"
+          />
+        </figure>
+        <figure
+          class="relative rounded-2xl overflow-hidden border border-zinc-800"
+        >
+          <img
+            src="car2.jpg"
+            alt="Оклейка автомобиля полиуретановой плёнкой в ОклейМск"
+            class="w-full h-64 sm:h-80 object-cover"
+            loading="lazy"
+          />
+        </figure>
+        <figure
+          class="relative rounded-2xl overflow-hidden border border-zinc-800"
+        >
+          <img
+            src="car3.jpg"
+            alt="Шумоизоляция салона и арок в ОклейМск"
+            class="w-full h-64 sm:h-80 object-cover"
+            loading="lazy"
+          />
+        </figure>
+        <figure
+          class="relative rounded-2xl overflow-hidden border border-zinc-800"
+        >
+          <img
+            src="car4.jpg"
+            alt="Полировка кузова в ОклейМск"
+            class="w-full h-64 sm:h-80 object-cover"
+            loading="lazy"
+          />
+        </figure>
+        <figure
+          class="relative rounded-2xl overflow-hidden border border-zinc-800"
+        >
+          <img
+            src="car5.jpg"
+            alt="Нанесение керамического покрытия в ОклейМск"
+            class="w-full h-64 sm:h-80 object-cover"
+            loading="lazy"
+          />
+        </figure>
+        <figure
+          class="relative rounded-2xl overflow-hidden border border-zinc-800"
+        >
+          <img
+            src="car6.jpg"
+            alt="Установка доводчиков дверей и PDR в ОклейМск"
+            class="w-full h-64 sm:h-80 object-cover"
+            loading="lazy"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <!-- ОТЗЫВЫ -->
+    <section id="reviews" class="bg-zinc-900/40 border-y border-zinc-800">
+      <div class="max-w-6xl mx-auto px-4 py-20">
+        <h2
+          class="font-display text-2xl sm:text-3xl font-bold text-zinc-50 text-center"
+        >
+          Отзывы клиентов
+        </h2>
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-5">
+          <blockquote
+            class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6"
+          >
+            <div class="flex text-amber-400 mb-4" aria-label="Оценка 5 из 5">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"
+                />
+              </svg>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"
+                />
+              </svg>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"
+                />
+              </svg>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"
+                />
+              </svg>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"
+                />
+              </svg>
+            </div>
+            <p class="text-zinc-300 text-sm leading-relaxed">
+              «Очень крутой салон, ребята все профессионалы, все выполняют в
+              срок и не очень дорого! Я очень доволен, делаю у них уже вторую
+              машину. Кстати, у них есть очень хороший ПДРщик — мне приговаривали,
+              что нужно дверь красить и цену загнули большую, а эти ребята
+              сделали всё изумительно, в 2 раза дешевле и красить не пришлось.
+              Всем рекомендую!»
+            </p>
+            <footer class="mt-4 text-zinc-500 text-sm">
+              Роман Крухмалев · Яндекс Карты
+            </footer>
+          </blockquote>
+          <blockquote
+            class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6"
+          >
+            <div class="flex text-amber-400 mb-4" aria-label="Оценка 5 из 5">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"
+                />
+              </svg>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"
+                />
+              </svg>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"
+                />
+              </svg>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"
+                />
+              </svg>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"
+                />
+              </svg>
+            </div>
+            <p class="text-zinc-300 text-sm leading-relaxed">
+              «Парни молодцы, сделали всё супер. Даже при разборе авто сделали
+              всё на отлично. Были небольшие дефекты, но это убрали через 10
+              дней на коррекции. Это нормально, когда появляются мелкие
+              артефакты, особенно при оклейке сложного автомобиля. Что особенно
+              понравилось помимо качественной работы — это отзывчивость Ивана.
+              Парни красавцы, клиентоориентированные, так держать!»
+            </p>
+            <footer class="mt-4 text-zinc-500 text-sm">
+              PVO-SOVA · Яндекс Карты
+            </footer>
+          </blockquote>
+          <blockquote
+            class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6"
+          >
+            <div class="flex text-amber-400 mb-4" aria-label="Оценка 5 из 5">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"
+                />
+              </svg>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"
+                />
+              </svg>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"
+                />
+              </svg>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"
+                />
+              </svg>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"
+                />
+              </svg>
+            </div>
+            <p class="text-zinc-300 text-sm leading-relaxed">
+              «Очень классный сервис, расположен в многоуровневом паркинге:
+              рядом, не отходя от кассы, можно помыть машину. Ребята вежливые,
+              внимательные к деталям, профессиональные, спокойно отвечают на все
+              вопросы, ценник не дерут, можно доверить машину и ключи и не
+              переживать. Обклеивала морду Volvo V40 — нареканий никаких. А
+              ещё всегда на связи и не нарушают сроки, что редкость.»
+            </p>
+            <footer class="mt-4 text-zinc-500 text-sm">
+              Александра К. · Яндекс Карты
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section
+      id="faq"
+      x-data="{ openFaq: 0 }"
+      class="max-w-3xl mx-auto px-4 py-20"
+    >
+      <h2
+        class="font-display text-2xl sm:text-3xl font-bold text-zinc-50 text-center"
+      >
+        Частые вопросы
+      </h2>
+      <div class="mt-10 divide-y divide-zinc-800 border-y border-zinc-800">
+        <div>
+          <button
+            @click="openFaq = openFaq === 0 ? -1 : 0"
+            class="w-full flex items-center justify-between gap-4 py-5 text-left"
+          >
+            <span class="text-zinc-100 font-medium text-sm sm:text-base"
+              >Зачем приезжать на коррекцию через 10 дней после оклейки?</span
+            >
+            <svg
+              class="w-5 h-5 text-amber-400 shrink-0 transition-transform"
+              :class="openFaq === 0 ? 'rotate-180' : ''"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M6 9l6 6 6-6" />
+            </svg>
+          </button>
+          <div
+            x-show="openFaq === 0"
+            class="pb-5 text-sm text-zinc-400 leading-relaxed"
+          >
+            Любой полиуретан проходит естественный процесс кристаллизации и
+            усадки клеевого слоя. Мы приглашаем каждого клиента на бесплатный
+            контрольный осмотр через 7–10 дней, чтобы убедиться в идеальном
+            прилегании всех кромок и стыков.
+          </div>
+        </div>
+        <div>
+          <button
+            @click="openFaq = openFaq === 1 ? -1 : 1"
+            class="w-full flex items-center justify-between gap-4 py-5 text-left"
+          >
+            <span class="text-zinc-100 font-medium text-sm sm:text-base"
+              >Повлияет ли установка доводчиков на дилерскую гарантию авто?</span
+            >
+            <svg
+              class="w-5 h-5 text-amber-400 shrink-0 transition-transform"
+              :class="openFaq === 1 ? 'rotate-180' : ''"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M6 9l6 6 6-6" />
+            </svg>
+          </button>
+          <div
+            x-show="openFaq === 1"
+            class="pb-5 text-sm text-zinc-400 leading-relaxed"
+          >
+            Нет, мы устанавливаем специализированные механизмы доводчиков
+            строго в заводские штатные крепления замков. Никакого сверления,
+            пиления или вмешательства в несущие конструкции кузова не
+            производится. Гарантия на механизмы и монтаж — 1 год.
+          </div>
+        </div>
+        <div>
+          <button
+            @click="openFaq = openFaq === 2 ? -1 : 2"
+            class="w-full flex items-center justify-between gap-4 py-5 text-left"
+          >
+            <span class="text-zinc-100 font-medium text-sm sm:text-base"
+              >За сколько дней делается полная шумоизоляция?</span
+            >
+            <svg
+              class="w-5 h-5 text-amber-400 shrink-0 transition-transform"
+              :class="openFaq === 2 ? 'rotate-180' : ''"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M6 9l6 6 6-6" />
+            </svg>
+          </button>
+          <div
+            x-show="openFaq === 2"
+            class="pb-5 text-sm text-zinc-400 leading-relaxed"
+          >
+            Локальная шумоизоляция (4 двери или 4 колесные арки) делается всего
+            за 1 день. Тотальная шумо- и виброизоляция всего кузова под ключ
+            занимает 2 рабочих дня.
+          </div>
+        </div>
+        <div>
+          <button
+            @click="openFaq = openFaq === 3 ? -1 : 3"
+            class="w-full flex items-center justify-between gap-4 py-5 text-left"
+          >
+            <span class="text-zinc-100 font-medium text-sm sm:text-base"
+              >Чем отличается полиуретановый сатин от обычного мата?</span
+            >
+            <svg
+              class="w-5 h-5 text-amber-400 shrink-0 transition-transform"
+              :class="openFaq === 3 ? 'rotate-180' : ''"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M6 9l6 6 6-6" />
+            </svg>
+          </button>
+          <div
+            x-show="openFaq === 3"
+            class="pb-5 text-sm text-zinc-400 leading-relaxed"
+          >
+            Матовый полиуретан даёт классический глухой матовый цвет, а сатин
+            обладает благородным шелковистым переливом на гранях автомобиля.
+            Оба материала на 100% защищают ЛКП от гравия и самозатягивают
+            царапины при нагреве.
+          </div>
+        </div>
+        <div>
+          <button
+            @click="openFaq = openFaq === 4 ? -1 : 4"
+            class="w-full flex items-center justify-between gap-4 py-5 text-left"
+          >
+            <span class="text-zinc-100 font-medium text-sm sm:text-base"
+              >Можно ли подождать автомобиль в сервисе со своей собакой?</span
+            >
+            <svg
+              class="w-5 h-5 text-amber-400 shrink-0 transition-transform"
+              :class="openFaq === 4 ? 'rotate-180' : ''"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M6 9l6 6 6-6" />
+            </svg>
+          </button>
+          <div
+            x-show="openFaq === 4"
+            class="pb-5 text-sm text-zinc-400 leading-relaxed"
+          >
+            Конечно! Мы дружелюбны к питомцам и разрешаем находиться в студии
+            со всеми животными.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- КОНТАКТЫ + ФОРМА -->
+    <section id="contacts" class="max-w-6xl mx-auto px-4 py-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+        <div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-zinc-50">
+            Контакты
+          </h2>
+          <ul class="mt-8 space-y-5 text-sm sm:text-base">
+            <li class="flex items-start gap-3">
+              <svg
+                class="w-5 h-5 text-amber-400 shrink-0 mt-0.5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span class="text-zinc-300"
+                >г. Москва, Бескудниковский бульвар, д. 19, стр. 1 · м.
+                Селигерская (700 м), м. Верхние Лихоборы (1,1 км)</span
+              >
+            </li>
+            <li class="flex items-start gap-3">
+              <svg
+                class="w-5 h-5 text-amber-400 shrink-0 mt-0.5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27 1.27a2 2 0 0 1 2.11.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"
+                />
+              </svg>
+              <a
+                href="tel:+79096684058"
+                class="text-zinc-300 hover:text-amber-400 transition-colors"
+                >+7 (909) 668-40-58</a
+              >
+            </li>
+            <li class="flex items-start gap-3">
+              <svg
+                class="w-5 h-5 text-amber-400 shrink-0 mt-0.5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+              </svg>
+              <a
+                href="https://t.me/okleymsk"
+                target="_blank"
+                rel="noopener"
+                class="text-zinc-300 hover:text-amber-400 transition-colors"
+                >Telegram: @okleymsk</a
+              >
+            </li>
+            <li class="flex items-start gap-3">
+              <svg
+                class="w-5 h-5 text-amber-400 shrink-0 mt-0.5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 6v6l4 2" />
+              </svg>
+              <span class="text-zinc-300"
+                >Ежедневно с 10:00 до 20:00, без выходных</span
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div
+          x-data="{ name: '', phone: '', agreed: false }"
+          class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 sm:p-8"
+        >
+          <h3 class="font-display font-semibold text-lg text-zinc-50">
+            Оставить заявку
+          </h3>
+          <p class="mt-2 text-sm text-zinc-500">
+            Опишите задачу — менеджер напишет в WhatsApp
+          </p>
+          <form
+            class="mt-6 space-y-4"
+            @submit.prevent="submitForm(name, phone, document.getElementById('form-message').value)"
+          >
+            <input
+              type="text"
+              x-model="name"
+              required
+              placeholder="Ваше имя"
+              class="w-full bg-zinc-950 border border-zinc-700 focus:border-amber-400 rounded-xl px-4 py-3 text-sm text-zinc-100 placeholder-zinc-600 outline-none transition-colors"
+            />
+            <input
+              type="tel"
+              x-model="phone"
+              required
+              placeholder="+7 9__ ___ __ __"
+              class="w-full bg-zinc-950 border border-zinc-700 focus:border-amber-400 rounded-xl px-4 py-3 text-sm text-zinc-100 placeholder-zinc-600 outline-none transition-colors"
+            />
+            <textarea
+              rows="3"
+              id="form-message"
+              placeholder="Автомобиль и интересующая услуга"
+              class="w-full bg-zinc-950 border border-zinc-700 focus:border-amber-400 rounded-xl px-4 py-3 text-sm text-zinc-100 placeholder-zinc-600 outline-none transition-colors"
+            ></textarea>
+            <label
+              class="flex items-start gap-3 text-xs text-zinc-500 cursor-pointer"
+            >
+              <input
+                type="checkbox"
+                x-model="agreed"
+                required
+                class="mt-0.5 shrink-0 accent-amber-500"
+              />
+              <span>
+                Нажимая кнопку, вы соглашаетесь с
+                <button
+                  type="button"
+                  @click.prevent="privacyOpen = true"
+                  class="text-amber-400 underline underline-offset-2"
+                >
+                  Политикой конфиденциальности
+                </button>
+                и обработкой персональных данных
+              </span>
+            </label>
+            <button
+              type="submit"
+              class="w-full bg-amber-500 hover:bg-amber-400 text-zinc-950 font-display font-semibold text-sm px-6 py-4 rounded-xl transition-colors"
+            >
+              Отправить заявку в WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПОДВАЛ -->
+    <footer class="border-t border-zinc-800 bg-zinc-950">
+      <div
+        class="max-w-6xl mx-auto px-4 py-10 text-xs sm:text-sm text-zinc-600 space-y-4"
+      >
+        <p>
+          <!-- УТОЧНИТЬ У КЛИЕНТА: юридическая форма и ФИО/наименование (ИП / ООО / самозанятый), ИНН, ОГРНИП -->
+          © 2026 ОклейМск. Студия автостайлинга и детейлинга ОклейМск, г.
+          Москва, Бескудниковский бульвар, д. 19, стр. 1.
+        </p>
+        <p>
+          Вся представленная на сайте информация носит информационный характер и
+          ни при каких условиях не является публичной офертой, определяемой
+          положениями Статьи 437 Гражданского кодекса РФ.
+        </p>
+        <p class="flex flex-wrap gap-x-4 gap-y-1">
+          <button
+            @click="privacyOpen = true"
+            class="hover:text-amber-400 transition-colors underline underline-offset-2"
+          >
+            Политика конфиденциальности
+          </button>
+          <button
+            @click="consentOpen = true"
+            class="hover:text-amber-400 transition-colors underline underline-offset-2"
+          >
+            Согласие на обработку персональных данных
+          </button>
+        </p>
+      </div>
+    </footer>
+
+    <!-- МОДАЛ: ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ -->
+    <div
+      x-show="privacyOpen"
+      x-cloak
+      class="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4"
+    >
+      <div
+        class="absolute inset-0 bg-black/70"
+        @click="privacyOpen = false"
+      ></div>
+      <div
+        x-show="privacyOpen"
+        x-transition.opacity
+        class="relative w-full sm:max-w-lg bg-zinc-900 border sm:rounded-2xl border-zinc-800 p-6 sm:p-8 max-h-[80vh] overflow-y-auto"
+      >
+        <div class="flex items-center justify-between mb-4">
+          <h4 class="font-display font-semibold text-lg text-zinc-50">
+            Политика конфиденциальности
+          </h4>
+          <button
+            @click="privacyOpen = false"
+            class="text-zinc-500 hover:text-amber-400"
+            aria-label="Закрыть"
+          >
+            <svg
+              class="w-6 h-6"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            >
+              <path d="M6 6l12 12M18 6L6 18" />
+            </svg>
+          </button>
+        </div>
+        <div class="text-sm text-zinc-400 space-y-3 leading-relaxed">
+          <p>
+            Настоящая Политика конфиденциальности определяет порядок обработки и
+            защиты персональных данных посетителей сайта ОклейМск в
+            соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О
+            персональных данных».
+          </p>
+          <p>
+            <strong class="text-zinc-300">Собираемые данные:</strong> имя и
+            номер телефона, которые вы оставляете в форме заявки или отправляете
+            в WhatsApp/Telegram.
+          </p>
+          <p>
+            <strong class="text-zinc-300">Цель обработки:</strong> связь с вами,
+            расчёт стоимости и запись на услуги детейлинга.
+          </p>
+          <p>
+            <strong class="text-zinc-300">Срок хранения:</strong> данные
+            хранятся до достижения цели обработки и удаляются по вашей просьбе.
+            Передача данных третьим лицам не осуществляется, за исключением
+            случаев, предусмотренных законодательством РФ.
+          </p>
+          <p>
+            Вы вправе в любой момент запросить изменение или удаление своих
+            данных, направив сообщение по телефону +7 (909) 668-40-58.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- МОДАЛ: СОГЛАСИЕ НА ОБРАБОТКУ ПД -->
+    <div
+      x-show="consentOpen"
+      x-cloak
+      class="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4"
+    >
+      <div
+        class="absolute inset-0 bg-black/70"
+        @click="consentOpen = false"
+      ></div>
+      <div
+        x-show="consentOpen"
+        x-transition.opacity
+        class="relative w-full sm:max-w-lg bg-zinc-900 border sm:rounded-2xl border-zinc-800 p-6 sm:p-8 max-h-[80vh] overflow-y-auto"
+      >
+        <div class="flex items-center justify-between mb-4">
+          <h4 class="font-display font-semibold text-lg text-zinc-50">
+            Согласие на обработку персональных данных
+          </h4>
+          <button
+            @click="consentOpen = false"
+            class="text-zinc-500 hover:text-amber-400"
+            aria-label="Закрыть"
+          >
+            <svg
+              class="w-6 h-6"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            >
+              <path d="M6 6l12 12M18 6L6 18" />
+            </svg>
+          </button>
+        </div>
+        <div class="text-sm text-zinc-400 space-y-3 leading-relaxed">
+          <p>
+            Отправляя заявку через форму сайта, WhatsApp или Telegram, вы даёте
+            согласие на обработку своих персональных данных (имя, номер
+            телефона) в объёме, необходимом для связи и оформления заказа, в
+            соответствии с 152-ФЗ «О персональных данных».
+          </p>
+          <p>
+            Согласие предоставляется путём совершения действий (нажатие кнопки
+            отправки), снимается обращением в адрес ОклейМск по телефону
+            +7 (909) 668-40-58.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ПЛАВАЮЩИЕ КНОПКИ СВЯЗИ -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col gap-3">
+      <a
+        :href="buildWaLink('')"
+        target="_blank"
+        rel="noopener"
+        aria-label="Написать в WhatsApp"
+        class="w-14 h-14 rounded-full bg-[#25D366] flex items-center justify-center shadow-lg shadow-black/40 hover:scale-105 transition-transform"
+      >
+        <svg class="w-7 h-7 text-white" viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.92-.94 1.12-.17.2-.35.22-.64.07a5.92 5.92 0 0 1-1.75-1.08 6.42 6.42 0 0 1-1.2-1.52c-.12-.2-.01-.32.14-.47.13-.13.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.6-.93-2.18-.24-.57-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.35-.27.27-1.02.98-1.02 2.4 0 1.4 1.02 2.78 1.17 2.98.15.2 2.05 3.15 5 4.4.68.3 1.22.48 1.65.61.7.22 1.35.19 1.86.11.58-.08 1.76-.7 2-1.42.24-.72.24-1.33.17-1.45-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.84 9.84 0 0 1 9.88 9.9c0 5.45-4.44 9.87-9.88 9.87M20.46 3.5A11.8 11.8 0 0 0 12.04 0C5.5 0 .18 5.33.18 11.87c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.9 11.9 0 0 0 5.71 1.45h.01c6.54 0 11.87-5.33 11.87-11.87 0-3.18-1.23-6.16-3.46-8.42"
+          />
+        </svg>
+      </a>
+      <a
+        href="https://t.me/okleymsk"
+        target="_blank"
+        rel="noopener"
+        aria-label="Написать в Telegram"
+        class="w-14 h-14 rounded-full bg-sky-500 flex items-center justify-center shadow-lg shadow-black/40 hover:scale-105 transition-transform"
+      >
+        <svg class="w-7 h-7 text-white" viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M22 4.2l-3 14.1c-.2.85-.82 1.07-1.65.66l-4.56-3.38-2.2 2.12c-.24.24-.45.44-.92.44l.32-4.7 8.5-7.7c.37-.33-.08-.52-.58-.19L8.2 11.3l-4.46-1.4c-.97-.3-.99-.97.2-1.46l17.2-6.64c.8-.3 1.5.19 1.27 1.5z"
+          />
+        </svg>
+      </a>
+    </div>
+
+    <script>
+      // Базовый номер для wa.me (без + и пробелов)
+      const WA_PHONE = "79096684058";
+
+      // Публичная функция: принимает название услуги (может быть пустым),
+      // возвращает готовую ссылку wa.me с предзаполненным текстом обращения.
+      // Используется hero-кнопкой и плавающей кнопкой.
+      function buildWaLink(serviceName) {
+        let text =
+          "Здравствуйте! Обращение с сайта ОклейМск. Хочу рассчитать стоимость";
+        if (serviceName) text += " услуги: " + serviceName;
+        text += ". Автомобиль: (марка/модель)";
+        return (
+          "https://wa.me/" + WA_PHONE + "?text=" + encodeURIComponent(text)
+        );
+      }
+
+      // Строчки прайса: открывают WhatsApp с названием конкретной услуги
+      document.querySelectorAll("[data-service]").forEach((link) => {
+        link.addEventListener("click", (e) => {
+          e.preventDefault();
+          const s = link.dataset.service;
+          const url =
+            "https://wa.me/" +
+            WA_PHONE +
+            "?text=" +
+            encodeURIComponent(
+              "Здравствуйте! Хочу уточнить стоимость услуги: " + s,
+            );
+          window.open(url, "_blank");
+        });
+      });
+
+      // Форма: собирает имя/телефон/сообщение и отправляет в WhatsApp
+      function submitForm(name, phone, message) {
+        const text =
+          "Здравствуйте! Заявка с сайта ОклейМск.\n" +
+          "Имя: " +
+          name +
+          "\n" +
+          "Телефон: " +
+          phone +
+          "\n" +
+          "Задача: " +
+          (message || "не указана");
+        window.open(
+          "https://wa.me/" + WA_PHONE + "?text=" + encodeURIComponent(text),
+          "_blank",
+        );
+      }
+    </script>
+  </body>
+</html>
